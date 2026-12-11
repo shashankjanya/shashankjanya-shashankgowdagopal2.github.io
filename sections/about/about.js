@@ -6,7 +6,7 @@ export default {
       <div class="about-content">
         <div class="about-text">
           <p>
-            I recently completed my Master's in Aerospace Engineering at the Technical University of Munich. Over the years, through various projects, I have discovered how I work best: I enjoy owning a project end to end, from the first idea through to the final result. I find being goal-oriented far more satisfying than being task-oriented, and I naturally gravitate toward taking full responsibility and accountability for my work. I have also found that dynamic environments and working under time pressure actually help me connect with a team and execute at a higher level.
+            I recently completed my Master's in Aerospace Engineering at the Technical University of Munich. Over the years, through various projects, I have discovered how I work best. I find being goal-oriented far more satisfying than being task-oriented, and I naturally gravitate toward taking full responsibility and accountability for my work. I have also found that dynamic environments and working under time pressure actually help me connect with a team and execute at a higher level.
           </p>
           <p>
             During my Bachelor's, I learned some of my most valuable lessons from projects that ultimately failed. In my Master's, I made entirely new mistakes and learned from those as well. I actively carry these lessons forward and apply them in my work, with a focus on continuous improvement and practical execution.
