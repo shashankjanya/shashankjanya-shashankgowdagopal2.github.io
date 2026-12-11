@@ -5,7 +5,7 @@ export default {
     container.innerHTML = `
       <div class="contact-content">
         <p class="contact-lead">
-        I’m currently looking for full-time opportunities in aircraft conceptual design, aligned with my master’s thesis work. If you’d like to discuss a role, a project idea, or just connect, feel free to reach out.
+        I’m currently looking for full-time opportunities in aircraft conceptual design and flight dynamics, the fields I’m most passionate about. If you’d like to discuss a role, a project idea, or just connect, feel free to reach out.
         </p>
         
 
